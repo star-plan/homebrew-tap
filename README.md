@@ -30,7 +30,7 @@ brew upgrade code-porter
 
 | Formula        | Source                                                              |
 | -------------- | ------------------------------------------------------------------- |
-| `aiquokka`     | [star-plan/aiquokka](https://github.com/star-plan/aiquokka)         |
+| `aiquokka`     | [iugamlabs/aiquokka](https://github.com/iugamlabs/aiquokka)         |
 | `ship`         | [heyoungai/ship](https://github.com/heyoungai/ship)                 |
 | `code-porter`  | [star-plan/code-porter](https://github.com/star-plan/code-porter)   |
 | `wechat-clone` | [star-plan/wechat-clone](https://github.com/star-plan/wechat-clone) |

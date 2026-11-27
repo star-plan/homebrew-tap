@@ -175,7 +175,7 @@ EOF
 }
 
 sync_aiquokka() {
-  local repo="star-plan/aiquokka"
+  local repo="iugamlabs/aiquokka"
   local tag version dir sums
   local m_arm m_amd l_arm l_amd
 
@@ -224,13 +224,13 @@ sync_aiquokka() {
 # Homebrew formula for aiquokka — updated by this tap's sync workflow.
 class Aiquokka < Formula
   desc "Unified subscription quota monitor for Claude, Codex, Cursor, Grok, and more"
-  homepage "https://github.com/star-plan/aiquokka"
+  homepage "https://github.com/iugamlabs/aiquokka"
   version "${version}"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/star-plan/aiquokka/releases/download/${tag}/${a_m_arm}"
+      url "https://github.com/iugamlabs/aiquokka/releases/download/${tag}/${a_m_arm}"
       sha256 "${m_arm}"
 
       def install
@@ -239,7 +239,7 @@ class Aiquokka < Formula
     end
 
     on_intel do
-      url "https://github.com/star-plan/aiquokka/releases/download/${tag}/${a_m_amd}"
+      url "https://github.com/iugamlabs/aiquokka/releases/download/${tag}/${a_m_amd}"
       sha256 "${m_amd}"
 
       def install
@@ -250,7 +250,7 @@ class Aiquokka < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/star-plan/aiquokka/releases/download/${tag}/${a_l_arm}"
+      url "https://github.com/iugamlabs/aiquokka/releases/download/${tag}/${a_l_arm}"
       sha256 "${l_arm}"
 
       def install
@@ -259,7 +259,7 @@ class Aiquokka < Formula
     end
 
     on_intel do
-      url "https://github.com/star-plan/aiquokka/releases/download/${tag}/${a_l_amd}"
+      url "https://github.com/iugamlabs/aiquokka/releases/download/${tag}/${a_l_amd}"
       sha256 "${l_amd}"
 
       def install
